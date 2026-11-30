@@ -1,6 +1,6 @@
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { CfnOutput, Duration, RemovalPolicy, Stack, type StackProps } from 'aws-cdk-lib';
+import { CfnOutput, Duration, RemovalPolicy, Size, Stack, type StackProps } from 'aws-cdk-lib';
 import * as acm from 'aws-cdk-lib/aws-certificatemanager';
 import * as cloudfront from 'aws-cdk-lib/aws-cloudfront';
 import * as origins from 'aws-cdk-lib/aws-cloudfront-origins';
@@ -254,6 +254,8 @@ function handler(event) {
         distribution,
         distributionPaths: ['/*'],
         memoryLimit: 512,
+        // The photos are over 250 MB; the upload needs room for the zip and its unpacked copy (the default is 512 MB).
+        ephemeralStorageSize: Size.gibibytes(2),
       });
     }
 
