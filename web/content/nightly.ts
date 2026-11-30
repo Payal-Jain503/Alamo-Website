@@ -21,6 +21,7 @@ export const nightlyPrice: Record<string, number> = {
   'oat-st': 195,
   'orchard': 199,
   'phlox-meadow': 247,
+  'pipers-swan': 350,
   'rolling': 250,
   'saffron-plum': 195,
   'san-antonio-3-bedroom': 175,
