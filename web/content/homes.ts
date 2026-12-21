@@ -58,6 +58,7 @@ export const homes: Home[] = [
     city: 'san-antonio',
     maxGuests: 16,
     bedrooms: 4,
+    bathrooms: 2.5,
     headline: 'A four-bedroom San Antonio home with its own movie theater and pool table',
     description: [
       'A spacious home with four bedrooms, made for family trips and group stays.',
@@ -75,6 +76,7 @@ export const homes: Home[] = [
     city: 'san-antonio',
     maxGuests: 10,
     bedrooms: 4,
+    bathrooms: 2,
     headline: 'A four-bedroom home in the Medical Center area with a pool table and game room',
     description: [
       'A comfortable four-bedroom home close to the Medical Center, good for families, traveling medical staff and small groups.',
@@ -91,6 +93,7 @@ export const homes: Home[] = [
     city: 'san-antonio',
     maxGuests: 14,
     bedrooms: 5,
+    bathrooms: 2.5,
     headline: 'A gated five-bedroom San Antonio home with a pool table and a covered deck',
     description: [
       'A spacious two-story brick home with five bedrooms, made for family trips and group stays, in a gated community near Highway 281 and Evans.',
@@ -107,6 +110,7 @@ export const homes: Home[] = [
     city: 'san-antonio',
     maxGuests: 16,
     bedrooms: 5,
+    bathrooms: 3.5,
     headline: 'A big San Antonio home with a private theater, pool table and poker room',
     description: [
       'A large two-story home with five bedrooms and 8 beds, made for big family trips, reunions and group stays.',
@@ -123,6 +127,7 @@ export const homes: Home[] = [
     city: 'san-antonio',
     maxGuests: 12,
     bedrooms: 4,
+    bathrooms: 2.5,
     headline: 'A four-bedroom San Antonio home with a pool table, air hockey and a big backyard',
     description: [
       'A roomy two-story home with four bedrooms and six beds, made for families and groups, near Highway 281 and Evans.',
@@ -155,6 +160,7 @@ export const homes: Home[] = [
     city: 'san-antonio',
     maxGuests: 12,
     bedrooms: 4,
+    bathrooms: 2.5,
     headline: 'A San Antonio home with four king beds, five TVs and an eight-seat dining table',
     description: [
       'A roomy two-story home with 6 beds, including four king beds, and 2.5 bathrooms, good for families and groups.',
@@ -187,6 +193,7 @@ export const homes: Home[] = [
     city: 'san-antonio',
     maxGuests: 16,
     bedrooms: 5,
+    bathrooms: 2.5,
     headline: 'A five-bedroom San Antonio home with a theater and a pool table',
     description: [
       'A five-bedroom San Antonio home with six beds, a 155-inch theater with a bed downstairs, and a pool and poker table, good for big families and groups.',
@@ -282,6 +289,7 @@ export const homes: Home[] = [
     city: 'san-antonio',
     maxGuests: 11,
     bedrooms: 4,
+    bathrooms: 2,
     headline: 'A six-bed, single-story San Antonio home near UTSA',
     description: [
       'A single-story San Antonio home with 6 beds in a gated community near UTSA, with a pool table.',
@@ -312,6 +320,7 @@ export const homes: Home[] = [
     city: 'san-antonio',
     maxGuests: 7,
     bedrooms: 3,
+    bathrooms: 2,
     headline: 'A three-bedroom San Antonio home by JW Marriott and TPC',
     description: [
       'A stylish three-bedroom San Antonio home near the JW Marriott resort and TPC San Antonio, in the Bulverde area.',
@@ -357,6 +366,7 @@ export const homes: Home[] = [
     city: 'san-antonio',
     maxGuests: 14,
     bedrooms: 3,
+    bathrooms: 2.5,
     headline: 'A six-king-bed San Antonio home with a pool and a pool table',
     description: [
       'A centrally located San Antonio home with 6 king beds, a swimming pool and a pool table.',
@@ -477,6 +487,7 @@ export const homes: Home[] = [
     name: 'Legend Point',
     city: 'san-antonio',
     maxGuests: 14,
+    bathrooms: 3,
     headline: 'A six-bed Stone Oak home with a 120-inch theater',
     description: ['A San Antonio home in Stone Oak with six beds, a 120-inch home theater, a ping pong table and a pool table.'],
     highlights: ['6 beds', '120-inch theater', 'Ping pong table', 'Pool table', 'Stone Oak'],
